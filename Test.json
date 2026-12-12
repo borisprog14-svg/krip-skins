@@ -1,0 +1,7 @@
+{
+  "username": "Test",
+  "skins": {
+    "default": "skins/Test.png"
+  },
+  "cape": "capes/Test.png"
+}
